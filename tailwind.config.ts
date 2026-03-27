@@ -8,11 +8,25 @@ const config: Config = {
   ],
   theme: {
     extend: {
-      backgroundImage: {
-        "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
-        "gradient-conic":
-          "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
+      fontFamily: {
+        heading: ["var(--font-heading)"],
+        body: ["var(--font-body)"]
       },
+      colors: {
+        brand: {
+          slate: "rgb(var(--brand-slate) / <alpha-value>)",
+          paper: "rgb(var(--brand-paper) / <alpha-value>)",
+          accent: "rgb(var(--brand-accent) / <alpha-value>)",
+          background: "rgb(var(--brand-background) / <alpha-value>)",
+          ink: "rgb(var(--brand-ink) / <alpha-value>)"
+        }
+      },
+      boxShadow: {
+        soft: "0 16px 40px rgba(46, 58, 70, 0.09)"
+      },
+      transitionDuration: {
+        900: "900ms"
+      }
     },
   },
   plugins: [],
